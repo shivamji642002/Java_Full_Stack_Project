@@ -1,6 +1,7 @@
 import React from 'react';
 import { Box, Typography, Button, Container, Grid, Card, CardContent, useMediaQuery } from '@mui/material';
 import { Link } from 'react-router-dom';
+import { red } from '@mui/material/colors';
 
 const LandingPage = () => {
   const isSmallScreen = useMediaQuery(theme => theme.breakpoints.down('sm'));
@@ -44,7 +45,7 @@ const LandingPage = () => {
               fontSize: isSmallScreen ? '2rem' : 'clamp(2rem, 5vw, 3rem)',
             }}
           >
-            Welcome to Employee Management System
+            Welcome to Student Management System
           </Typography>
           <Typography
             variant="h6"
@@ -60,7 +61,7 @@ const LandingPage = () => {
             to="/dashboard"
             variant="contained"
             sx={{
-              backgroundColor: '#ff9800',
+              backgroundColor: "#ffebee",
               color: 'white',
               padding: '0.75rem 1.5rem',
               fontSize: '1rem',
@@ -70,7 +71,7 @@ const LandingPage = () => {
               },
             }}
           >
-            Go to Dashboard
+            Welcome to Batch-3
           </Button>
         </Box>
 
