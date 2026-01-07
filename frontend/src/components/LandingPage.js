@@ -151,7 +151,7 @@ const LandingPage = () => {
                     },
                   }}
                 >
-                  Go to Dashboard
+                  Go to Btach 3
                 </Button>
               </CardContent>
             </Card>
