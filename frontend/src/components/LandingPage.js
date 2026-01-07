@@ -26,7 +26,7 @@ const LandingPage = () => {
             textAlign: 'center',
             marginBottom: '3rem',
             padding: '2rem',
-            backgroundColor: '#3f51b5',
+            backgroundColor: '#b53f76ff',
             color: 'white',
             borderRadius: 2,
             boxShadow: 3,
@@ -44,7 +44,7 @@ const LandingPage = () => {
               fontSize: isSmallScreen ? '2rem' : 'clamp(2rem, 5vw, 3rem)',
             }}
           >
-            Welcome to Employee Management System
+            Welcome to Akshaya's Website
           </Typography>
           <Typography
             variant="h6"
@@ -70,7 +70,7 @@ const LandingPage = () => {
               },
             }}
           >
-            Go to Dashboard
+            Welcome to Batch 3
           </Button>
         </Box>
 
@@ -151,7 +151,8 @@ const LandingPage = () => {
                     },
                   }}
                 >
-                  Go to Dashboard
+                  Welcome To Batch 3
+                  
                 </Button>
               </CardContent>
             </Card>
