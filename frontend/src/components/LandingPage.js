@@ -44,7 +44,7 @@ const LandingPage = () => {
               fontSize: isSmallScreen ? '2rem' : 'clamp(2rem, 5vw, 3rem)',
             }}
           >
-            Welcome to Employee Management System
+            Welocme to School Management
           </Typography>
           <Typography
             variant="h6"
@@ -70,7 +70,7 @@ const LandingPage = () => {
               },
             }}
           >
-            Go to Dashboard
+            Go to 
           </Button>
         </Box>
 
@@ -83,7 +83,7 @@ const LandingPage = () => {
                   Manage Employees
                 </Typography>
                 <Typography variant="body1" sx={{ marginBottom: '1rem' }}>
-                  Easily manage your employee records, track details, and maintain an up-to-date roster.
+                  Easily manage your harrrr records, track details, and maintain an up-to-date roster.
                 </Typography>
                 <Button
                   component={Link}
