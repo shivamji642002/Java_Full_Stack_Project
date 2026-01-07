@@ -151,7 +151,7 @@ const LandingPage = () => {
                     },
                   }}
                 >
-                  Go to BATCH 33
+                  Go to BATCH 3
                 </Button>
               </CardContent>
             </Card>
