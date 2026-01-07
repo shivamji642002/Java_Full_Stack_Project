@@ -70,7 +70,7 @@ const LandingPage = () => {
               },
             }}
           >
-            Go to Dashboard
+            Welcome to Batch 3
           </Button>
         </Box>
 
@@ -151,7 +151,8 @@ const LandingPage = () => {
                     },
                   }}
                 >
-                  Go to Dashboard
+                  Welcome To Batch 3
+                  
                 </Button>
               </CardContent>
             </Card>
