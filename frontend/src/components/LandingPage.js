@@ -1,5 +1,4 @@
-import React from 'react';
-import { Box, Typography, Button, Container, Grid, Card, CardContent, useMediaQuery } from '@mui/material';
+import { Box, Button, Card, CardContent, Container, Grid, Typography, useMediaQuery } from '@mui/material';
 import { Link } from 'react-router-dom';
 
 const LandingPage = () => {
@@ -44,7 +43,7 @@ const LandingPage = () => {
               fontSize: isSmallScreen ? '2rem' : 'clamp(2rem, 5vw, 3rem)',
             }}
           >
-            Welcome to Employee Management System
+            Welcome to Dream World
           </Typography>
           <Typography
             variant="h6"
@@ -60,13 +59,13 @@ const LandingPage = () => {
             to="/dashboard"
             variant="contained"
             sx={{
-              backgroundColor: '#ff9800',
-              color: 'white',
+              backgroundColor: '#18801fff',
+              color: 'red',
               padding: '0.75rem 1.5rem',
               fontSize: '1rem',
               fontWeight: 600,
               '&:hover': {
-                backgroundColor: '#e68900',
+                backgroundColor: '#5c00e6ff',
               },
             }}
           >
@@ -117,7 +116,7 @@ const LandingPage = () => {
                   to="/departments"
                   variant="contained"
                   sx={{
-                    backgroundColor: '#3f51b5',
+                    backgroundColor: '#6a3f8fff',
                     color: 'white',
                     '&:hover': {
                       backgroundColor: '#333f91',
@@ -185,7 +184,7 @@ const LandingPage = () => {
             marginTop: '4rem',
             padding: '2rem',
             textAlign: 'center',
-            backgroundColor: '#fff',
+            backgroundColor: '#ffffffff',
             borderRadius: 2,
             boxShadow: 3,
           }}
