@@ -45,7 +45,7 @@ const LandingPage = () => {
             }}
           >
             welcome world
-            
+
           </Typography>
           <Typography
             variant="h6"
@@ -71,7 +71,7 @@ const LandingPage = () => {
               },
             }}
           >
-            Go to Dashboard
+            Go to Batch 3
           </Button>
         </Box>
 
@@ -152,7 +152,7 @@ const LandingPage = () => {
                     },
                   }}
                 >
-                  Go to Dashboard
+                  go to Batch 3
                 </Button>
               </CardContent>
             </Card>
