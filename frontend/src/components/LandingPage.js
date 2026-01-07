@@ -44,7 +44,7 @@ const LandingPage = () => {
               fontSize: isSmallScreen ? '2rem' : 'clamp(2rem, 5vw, 3rem)',
             }}
           >
-            Welcome to Employee Management System
+            Welcome to F1 RACE
           </Typography>
           <Typography
             variant="h6"
@@ -70,7 +70,7 @@ const LandingPage = () => {
               },
             }}
           >
-            Go to Dashboard
+            Go to bTACH 3
           </Button>
         </Box>
 
@@ -151,7 +151,7 @@ const LandingPage = () => {
                     },
                   }}
                 >
-                  Go to Dashboard
+                  Go to BATCH 3
                 </Button>
               </CardContent>
             </Card>
