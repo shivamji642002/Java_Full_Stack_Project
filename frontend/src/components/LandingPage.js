@@ -44,7 +44,7 @@ const LandingPage = () => {
               fontSize: isSmallScreen ? '2rem' : 'clamp(2rem, 5vw, 3rem)',
             }}
           >
-            Welcome to Employee Management System
+            Hey there ,Iam here you are here to manage your employees!
           </Typography>
           <Typography
             variant="h6"
